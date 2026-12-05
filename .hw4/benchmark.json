@@ -1,0 +1,123 @@
+{
+  "variant": 26,
+  "first_day": "2025-05-02",
+  "last_day": "2025-05-08",
+  "currency": "CNY",
+  "python_location": "локально, Darwin 24.3.0, arm64, Python 3.12.5",
+  "database_location": "удалённые учебные серверы курса",
+  "measured_at_utc": "2026-12-05T15:02:48+00:00",
+  "results": [
+    {
+      "database": "PostgreSQL",
+      "samples_ms": [
+        144.330375,
+        147.167125,
+        146.705042,
+        154.46925,
+        340.336625
+      ],
+      "median_ms": 147.167125,
+      "peak_mib": 33.5,
+      "daily": [
+        {
+          "day": "2025-05-02",
+          "attempts": 4246,
+          "successful": 4057,
+          "revenue_kopecks": 110954300
+        },
+        {
+          "day": "2025-05-03",
+          "attempts": 4175,
+          "successful": 3977,
+          "revenue_kopecks": 110702300
+        },
+        {
+          "day": "2025-05-04",
+          "attempts": 4280,
+          "successful": 4101,
+          "revenue_kopecks": 112329900
+        },
+        {
+          "day": "2025-05-05",
+          "attempts": 4231,
+          "successful": 4030,
+          "revenue_kopecks": 110977000
+        },
+        {
+          "day": "2025-05-06",
+          "attempts": 4216,
+          "successful": 4028,
+          "revenue_kopecks": 109717200
+        },
+        {
+          "day": "2025-05-07",
+          "attempts": 4175,
+          "successful": 3973,
+          "revenue_kopecks": 110542700
+        },
+        {
+          "day": "2025-05-08",
+          "attempts": 4264,
+          "successful": 4077,
+          "revenue_kopecks": 112152300
+        }
+      ]
+    },
+    {
+      "database": "ClickHouse",
+      "samples_ms": [
+        115.257958,
+        176.074083,
+        112.713458,
+        117.663291,
+        112.362541
+      ],
+      "median_ms": 115.257958,
+      "peak_mib": 36.90625,
+      "daily": [
+        {
+          "day": "2025-05-02",
+          "attempts": 4246,
+          "successful": 4057,
+          "revenue_kopecks": 110954300
+        },
+        {
+          "day": "2025-05-03",
+          "attempts": 4175,
+          "successful": 3977,
+          "revenue_kopecks": 110702300
+        },
+        {
+          "day": "2025-05-04",
+          "attempts": 4280,
+          "successful": 4101,
+          "revenue_kopecks": 112329900
+        },
+        {
+          "day": "2025-05-05",
+          "attempts": 4231,
+          "successful": 4030,
+          "revenue_kopecks": 110977000
+        },
+        {
+          "day": "2025-05-06",
+          "attempts": 4216,
+          "successful": 4028,
+          "revenue_kopecks": 109717200
+        },
+        {
+          "day": "2025-05-07",
+          "attempts": 4175,
+          "successful": 3973,
+          "revenue_kopecks": 110542700
+        },
+        {
+          "day": "2025-05-08",
+          "attempts": 4264,
+          "successful": 4077,
+          "revenue_kopecks": 112152300
+        }
+      ]
+    }
+  ]
+}
